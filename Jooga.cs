@@ -7,6 +7,7 @@ namespace FitLife
     public class Jooga : Treening
     {
         public Jooga() : base("Jooga") { }
-        public override double ArvutaKalorid(double kaal, int raskus) => Kestus * 3.0;
+        public override double ArvutaKalorid(double kaal, int raskus) =>
+            this.Kestus * 3.0;
     }
 }

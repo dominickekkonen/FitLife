@@ -7,6 +7,7 @@ namespace FitLife
     public class Velosport : Treening
     {
         public Velosport() : base("Velosport") { }
-        public override double ArvutaKalorid(double kaal, int raskus) => Kestus * (raskus / 2.0) * (kaal / 100) * 5;
+        public override double ArvutaKalorid(double kaal, int raskus) =>
+            this.Kestus * (raskus / 2.0) * (kaal / 100) * 5;
     }
 }

@@ -7,6 +7,7 @@ namespace FitLife
     public class Jooksmine : Treening
     {
         public Jooksmine() : base("Jooksmine") { }
-        public override double ArvutaKalorid(double kaal, int raskus) => Kestus * (raskus * 1.2) * (kaal / 100);
+        public override double ArvutaKalorid(double kaal, int raskus) =>
+            this.Kestus * (raskus * 1.1) * (kaal / 100);
     }
 }

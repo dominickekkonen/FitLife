@@ -14,9 +14,9 @@
             Console.Write("Sisesta nimi: ");
             Nimi = Console.ReadLine();
 
-            Kaal = LoeTurvalineArv("Sisesta kaal (kg) [30-250]: ", 30, 250);
-            Pikkus = LoeTurvalineArv("Sisesta pikkus (cm) [100-250]: ", 100, 250);
-            Vanus = (int)LoeTurvalineArv("Sisesta vanus [10-110]: ", 10, 110);
+            Kaal = LoeTurvalineArv("Sisesta kaal (kg): ", 30, 250);
+            Pikkus = LoeTurvalineArv("Sisesta pikkus (cm): ", 100, 250);
+            Vanus = (int)LoeTurvalineArv("Sisesta vanus: ", 10, 110);
         }
 
         private double LoeTurvalineArv(string kysimus, double min, double max)
